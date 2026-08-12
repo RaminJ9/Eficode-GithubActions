@@ -1,11 +1,15 @@
 name: Main workflow
 on: 
+# This adds ruleset.
+# Trigger the workflow on push or pull request,
+  # but only for the main branch
   push:
     branches:
       - main
   pull_request:
     branches:
       - main
+# ending of the rule thingy.
 env:
   github_username: raminj9
   github_password: ${{ secrets.GITHUB_TOKEN}}
